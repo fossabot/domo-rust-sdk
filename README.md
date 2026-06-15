@@ -1,3 +1,5 @@
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2Fdomoinc%2Fdomo-rust-sdk.svg?type=shield)](https://app.fossa.com/projects/git%2Bgithub.com%2Fdomoinc%2Fdomo-rust-sdk?ref=badge_shield)
+
 Domo SDK
 ===
 
@@ -110,3 +112,6 @@ Updates
 * Due to this there is some functionality with uploading attachments in workflows that are not working
 * The binary now runs on async as well
 * Provided an error object for better error output including toes to send to support.
+
+## License
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2Fdomoinc%2Fdomo-rust-sdk.svg?type=large)](https://app.fossa.com/projects/git%2Bgithub.com%2Fdomoinc%2Fdomo-rust-sdk?ref=badge_large)
